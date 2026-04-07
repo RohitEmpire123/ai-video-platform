@@ -1,0 +1,15 @@
+# env file
+.env
+
+# python virtual env
+venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# logs
+*.log
+# audio/video output files
+audio/
+video/
